@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="500" viewBox="0 0 1600 500" role="img" aria-labelledby="title desc">
+  <title id="title">미즈노 시오리의 정돈된 아침 책상</title>
+  <desc id="desc">남빛 책갈피가 놓인 가족 일정표와 펜, 찻잔, 도라지꽃이 단정히 놓인 밝은 책상</desc>
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F7F3EA"/><stop offset=".58" stop-color="#EEF2EF"/><stop offset="1" stop-color="#DCE8E5"/>
+    </linearGradient>
+    <linearGradient id="desk" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#DCC8A8"/><stop offset=".5" stop-color="#E8D9BD"/><stop offset="1" stop-color="#D4BD98"/>
+    </linearGradient>
+    <linearGradient id="indigo" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#263A5A"/><stop offset="1" stop-color="#45637D"/>
+    </linearGradient>
+    <pattern id="paper" width="90" height="90" patternUnits="userSpaceOnUse">
+      <path d="M0 12C28 2 47 22 90 7M4 71c31-17 54 8 86-9" fill="none" stroke="#C8B995" stroke-width="1" opacity=".13"/>
+    </pattern>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="9" stdDeviation="9" flood-color="#30444D" flood-opacity=".18"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="500" fill="url(#wall)"/>
+  <rect width="1600" height="500" fill="url(#paper)"/>
+  <path d="M1100 0h500v310c-128-26-242-78-309-165C1249 90 1188 39 1100 0Z" fill="#FFFFFF" opacity=".48"/>
+  <g opacity=".16" stroke="#68877F" stroke-width="4">
+    <path d="M1356 0v288M1476 0v314M1100 112h500M1100 225h500"/>
+  </g>
+  <path d="M1092 0h12v318h-12z" fill="#B79D73" opacity=".55"/>
+  <ellipse cx="1250" cy="100" rx="190" ry="52" fill="#FFFDF5" opacity=".47" transform="rotate(28 1250 100)"/>
+
+  <rect y="348" width="1600" height="152" fill="url(#desk)"/>
+  <path d="M0 382c310-18 540 24 840 0s505-8 760 8" fill="none" stroke="#B79F7D" stroke-width="2" opacity=".28"/>
+  <path d="M0 456c276-16 597 19 940-3s471-4 660 11" fill="none" stroke="#B79F7D" stroke-width="2" opacity=".2"/>
+
+  <!-- planner -->
+  <g transform="translate(92 244) rotate(-3)" filter="url(#shadow)">
+    <rect width="430" height="214" rx="10" fill="#FDFBF5" stroke="#CBBEAA"/>
+    <rect x="207" width="16" height="214" fill="#ECE5D8"/>
+    <path d="M22 54h170M238 54h170M22 92h170M238 92h170M22 130h170M238 130h170M22 168h170M238 168h170" stroke="#B8C9C5" stroke-width="2" opacity=".7"/>
+    <path d="M65 37v153M108 37v153M151 37v153M281 37v153M324 37v153M367 37v153" stroke="#D6DEDB" stroke-width="1.4"/>
+    <path d="M18 10h180M232 10h180" stroke="#526F7F" stroke-width="4" opacity=".72"/>
+    <path d="M170 -2h31v226l-15-18-16 18Z" fill="url(#indigo)"/>
+  </g>
+
+  <!-- pen and cards -->
+  <g transform="translate(480 410) rotate(-8)" filter="url(#shadow)">
+    <rect width="282" height="18" rx="9" fill="#273B57"/>
+    <rect x="36" width="8" height="18" fill="#C6A66A"/>
+    <path d="M282 2l35 7-35 7Z" fill="#B89A5E"/>
+  </g>
+  <g transform="translate(42 334) rotate(-7)" filter="url(#shadow)">
+    <rect width="126" height="78" rx="5" fill="#E9F0EC" stroke="#77938D"/>
+    <rect x="10" y="10" width="106" height="58" rx="3" fill="none" stroke="#A9BDB7"/>
+    <circle cx="20" cy="20" r="3" fill="#B89A5E"/>
+  </g>
+
+  <!-- tea -->
+  <g transform="translate(1170 320)" filter="url(#shadow)">
+    <ellipse cx="96" cy="139" rx="101" ry="25" fill="#E7E1D2" stroke="#9EAD9F" stroke-width="3"/>
+    <path d="M28 28h134l-12 98c-3 22-111 22-114 0Z" fill="#B7CDC4" stroke="#6E918B" stroke-width="3"/>
+    <ellipse cx="95" cy="29" rx="67" ry="19" fill="#E7F0EA" stroke="#6E918B" stroke-width="3"/>
+    <ellipse cx="95" cy="31" rx="55" ry="12" fill="#A8754D"/>
+    <path d="M158 52c59-8 64 67 7 69" fill="none" stroke="#6E918B" stroke-width="15"/>
+    <path d="M158 55c42-4 43 51 8 52" fill="none" stroke="#E7E1D2" stroke-width="8"/>
+  </g>
+
+  <!-- vase and bellflowers -->
+  <g transform="translate(1420 174)" filter="url(#shadow)">
+    <path d="M43 115h74l-10 133c-2 20-52 20-54 0Z" fill="#DCE9E5" fill-opacity=".82" stroke="#6E918B" stroke-width="3"/>
+    <path d="M51 145h58" stroke="#A8C4BC" stroke-width="3" opacity=".7"/>
+    <path d="M79 123C72 68 55 45 25 18M83 122C95 70 115 42 146 22M80 111c2-45-3-70-14-97" fill="none" stroke="#52776C" stroke-width="5" stroke-linecap="round"/>
+    <g fill="#F7F4E9" stroke="#6E918B" stroke-width="2">
+      <path d="M16 8c15-10 30 2 29 18-13 3-28-2-29-18Z"/><path d="M134 10c16-6 28 8 23 23-14 0-27-8-23-23Z"/><path d="M54 2c13-7 25 4 22 18-12 1-23-5-22-18Z"/>
+    </g>
+    <g fill="#667FA1">
+      <path d="M24 17c-16 4-22 18-10 31 15-2 25-17 10-31Z"/><path d="M146 22c15 6 18 21 4 32-14-5-20-21-4-32Z"/><path d="M66 13c-13 7-15 20-3 29 13-5 19-20 3-29Z"/>
+    </g>
+  </g>
+
+  <!-- quiet bookmark emblem in negative space -->
+  <g transform="translate(786 104)" opacity=".22">
+    <path d="M0 0h58v92L29 73 0 92Z" fill="#263A5A"/>
+    <circle cx="29" cy="29" r="9" fill="#B89A5E"/>
+  </g>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="72" viewBox="0 0 720 72" role="img" aria-labelledby="title desc">
+  <title id="title">남빛 책갈피 구분 장식</title>
+  <desc id="desc">가느다란 금빛 선 사이에 남빛 책갈피와 청록빛 잎이 놓인 장식</desc>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M54 36H318M402 36H666" stroke="#B89A5E" stroke-width="1.5" opacity=".78"/>
+    <path d="M235 31c18-11 34-11 49 0M485 31c-18-11-34-11-49 0" stroke="#6E918B" stroke-width="2"/>
+    <path d="M253 25c-11-7-21-5-27 3 11 6 20 5 27-3ZM467 25c11-7 21-5 27 3-11 6-20 5-27-3Z" fill="#B8CCC5" stroke="#6E918B" stroke-width="1.2"/>
+  </g>
+  <g transform="translate(336 6)">
+    <path d="M0 0h48v59L24 45 0 59Z" fill="#263A5A"/>
+    <path d="M7 7h34v39l-17-10L7 46Z" fill="#334F73"/>
+    <circle cx="24" cy="20" r="6" fill="#C6A66A"/>
+    <path d="M24 13v14M17 20h14" stroke="#F3E9D5" stroke-width="1.4" opacity=".9"/>
+  </g>
+</svg>
